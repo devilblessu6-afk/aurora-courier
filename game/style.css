@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+  --ink: #eaf4ff;
+  --panel: #0b1d33;
+  --gold: #ffc95e;
+  --mint: #6ff2c4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% -10%, #173a5e 0%, #071426 55%, #040b18 100%);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 18px 12px 28px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+}
+
+canvas#sky {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  border: 2px solid rgba(140, 210, 255, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(20, 60, 100, 0.35);
+  background: #0a1f3d;
+  cursor: crosshair;
+}
+
+#bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+#bar button {
+  appearance: none;
+  border: 1px solid rgba(255, 201, 94, 0.65);
+  background: linear-gradient(180deg, #1d4a73, #123354);
+  color: var(--ink);
+  font: 600 15px/1 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  padding: 11px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.15s ease;
+}
+
+#bar button:hover { background: linear-gradient(180deg, #28608f, #17436b); }
+#bar button:active { transform: translateY(1px) scale(0.99); }
+#bar button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+
+#btn-start {
+  background: linear-gradient(180deg, #ffcf6e, #f2a93b);
+  color: #40260a;
+  border-color: #ffe1a1;
+}
+
+#hint {
+  color: #b9d6f2;
+  font-size: 14px;
+  margin-left: 4px;
+}
+
+#blurb {
+  color: #9fc2e4;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 880px;
+  margin: 12px 2px 0;
+}
